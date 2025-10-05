@@ -1,0 +1,11 @@
+{
+    "scriptsPath": "./scriptsCI",
+    "logsPath": "./scriptsCI/logs",
+    "requirementsPath": "./scriptsCI/requirements",
+    "requirements": [
+    ],
+    "substages": [
+        "build"
+    ],
+    "version": 2
+}
